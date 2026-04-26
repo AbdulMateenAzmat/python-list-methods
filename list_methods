@@ -1,0 +1,67 @@
+my_list = [10,23,45,67,8,0,21,23]
+
+my_list.reverse()   # reverse the list (ulta kar deta hai)
+print(my_list)
+
+my_list.sort()   # arrange in ascending order (ab ye modified list ko hi consider kare ga)
+print(my_list)
+
+my_list.append(79)   # 79 ko list ke akhhar per add karta hai (sirf ek item)
+print(my_list)
+
+my_list.sort(reverse=True)   # descending order me arrange karta hai
+print(my_list)
+
+print(my_list.count(23))   # count how many times 23 appears
+
+m = len(my_list)   # list ki length batata hai
+print(m)
+
+k = my_list.index(45)   # given value ka index batata hai
+print(k)
+
+l = my_list.copy()   # copy banata hai (new list)
+l[4] = 99
+print(my_list)   # original list same rahe gi
+print(l)         # copy me change hoga
+
+m = 456, 890, 789   # ye tuple hai
+my_list.extend(m)   # multiple items add karta hai
+print(my_list)
+
+my_list.pop(5)   # given index ka element remove karta hai
+print(my_list)
+
+my_list.insert(2, 93)   # given index par value insert karta hai
+print(my_list)
+
+my_list.remove(23)   # first occurrence of 23 remove karta hai
+print(my_list)
+
+my_list.clear()   # poori list empty kar deta hai
+print(my_list)
+
+# ----------- Extra Useful Functions -----------
+
+my_list = [5, 2, 9, 1]
+
+new_list = sorted(my_list)   # new sorted list return karta hai (original change nahi hoti)
+print(new_list)
+
+print(max(my_list))   # sab se bara element
+print(min(my_list))   # sab se chota element
+print(sum(my_list))   # sum of elements
+
+# ----------- Extra Concept -----------
+
+# pop() without index
+x = my_list.pop()   # last element remove kare ga
+print(x)
+print(my_list)
+
+# index with range
+# print(my_list.index(2, 0, 3))   # optional start aur end range
+
+# sort with key
+my_list.sort(key=lambda x: x)   # custom sorting
+print(my_list)
